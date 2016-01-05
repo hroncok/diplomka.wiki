@@ -1,0 +1,3 @@
+* https://rozvoj.fit.cvut.cz/Main/rozvrhy-utvs-db[popis pohledů ÚTVS]
+* http://cvut.github.io/sirius/docs/api-v1.html[dokumentace Sirius API]
+* http://jsonapi.org[specifikace JSON API]
