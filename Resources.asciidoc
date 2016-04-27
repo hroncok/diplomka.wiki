@@ -1,3 +1,7 @@
 * https://rozvoj.fit.cvut.cz/Main/rozvrhy-utvs-db[popis pohledů ÚTVS]
 * http://cvut.github.io/sirius/docs/api-v1.html[dokumentace Sirius API]
 * http://jsonapi.org[specifikace JSON API]
+
+* http://www.mayerdan.com/ruby/2012/11/11/bugs-per-line-of-code-ratio/
+* Simplicity is a great virtue but it requires hard work to achieve it and education to appreciate it. And to make matters worse: complexity sells better. (Dijkstra (1984) On the nature of Computing Science (EWD896))
+* https://en.wikiquote.org/wiki/Edsger_W._Dijkstra
